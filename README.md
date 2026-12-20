@@ -1,19 +1,21 @@
 # Algorithm Concepts
 
 **From Basics to Advanced Made Simple**  
-An open textbook by [Amin Milani Fard](https://aminmf.github.io/) · Version 0.3 · 20 December 2026
+An open textbook by [Amin Milani Fard](https://aminmf.github.io/) · v0.9 · Public Review Draft · 20 December 2026
 
-**[Book releases](https://github.com/aminmf/algorithm-concepts-book/releases)** · [Errata](ERRATA.md) · [Changes](CHANGELOG.md) · [Report an issue](https://github.com/aminmf/algorithm-concepts-book/issues/new) · [Cite the book](#cite-the-book)
+**[Book website](https://aminmf.github.io/algorithm-concepts-book/)** · **[Book releases](https://github.com/aminmf/algorithm-concepts-book/releases)** · [Errata](ERRATA.md) · [Changelog](CHANGELOG.md) · [History](HISTORY.md) · [Report an issue](https://github.com/aminmf/algorithm-concepts-book/issues/new) · [Cite the book](#cite-the-book)
 
-<a href="assets/cover.png"><img align="right" width="215" src="assets/cover.png" alt="The cover knot forms a cycle of five dots. One red edge joins the two red dots. The other four edges are navy."></a>
+<a href="assets/cover.png"><img align="right" width="235" src="assets/cover.png" alt="The cover knot forms a cycle of five dots. One red edge joins the two red dots. The other four edges are navy."></a>
 
 ## About the book
 
-*Algorithm Concepts* is a free and openly licensed textbook that introduces algorithms from the fundamentals to advanced and emerging topics, emphasizing intuition, worked examples, visual explanations, and mathematical reasoning. The book grew out of more than two decades of teaching algorithms and related subjects, including sixteen offerings of the graduate-level Algorithm Concepts course at New York Institute of Technology. I began developing the manuscript in 2019 and refined it over approximately seven years through classroom experience, student feedback, and successive revisions.
+*Algorithm Concepts* is a free and openly licensed textbook that introduces algorithms from the fundamentals to advanced and emerging topics, emphasizing intuition, worked examples, visual explanations, and mathematical reasoning.
+
+The book grew out of more than two decades of teaching algorithms and related subjects, including sixteen offerings of the graduate-level *Algorithm Concepts* course (CSCI 651) at New York Institute of Technology. I began developing the manuscript in 2019 and refined it over approximately seven years through classroom experience, student feedback, and successive revisions.
 
 Learn more about [how this book was made](HISTORY.md), including its origins, development, and the role of AI.
 
-The book starts with instructions you can follow by hand and builds toward proofs, performance analysis, and open problems. Its 33 chapters include 579 exercises, with answers to 65 selected exercises in Appendix D.
+The book starts with instructions you can follow by hand and builds toward proofs, performance analysis, and open problems. Its 33 chapters include 587 exercises, with answers to 65 selected exercises in Appendix D.
 
 ## Try the puzzle on the cover
 
@@ -23,7 +25,7 @@ Ignore the two straight tails. Each dot is a vertex. Follow the strand from one 
 2. Can you split the dots into two groups so that each navy edge connects different groups?
 3. What happens if the red edge must also connect different groups?
 
-See §7.3.3 for shortest paths and Example 24.21 for the maximum cut.
+See §7.3.3 for shortest paths and Example 24.21 on p. 521 for the maximum cut.
 
 <br clear="right">
 
@@ -41,7 +43,7 @@ Check [Releases](https://github.com/aminmf/algorithm-concepts-book/releases) for
 **Teaching a class?** Use two versions of knapsack to compare four approaches. If you can take part of an item, a greedy rule solves the knapsack problem (§9.2). What fails when each item must be taken whole or left behind? Compare dynamic programming (§10.8), branch and bound (§12.3), and approximation (§24.7).
 
 <details>
-<summary><strong>Browse all 33 chapters and four appendices by printed page number</strong></summary>
+<summary><strong>Browse all 33 chapters and four appendices by printed page number in v0.9</strong></summary>
 
 | **Part I · Foundations** | **Page** |
 | :--- | ---: |
@@ -49,54 +51,54 @@ Check [Releases](https://github.com/aminmf/algorithm-concepts-book/releases) for
 | 2. Mathematical Background and Complexity Analysis | 19 |
 | 3. Recursion and Recurrences | 50 |
 | 4. Searching and Sorting | 75 |
-| 5. Basic Data Structures | 96 |
-| 6. Trees, Heaps, and Priority Queues | 133 |
-| 7. Graphs and Graph Traversal | 172 |
+| 5. Basic Data Structures | 95 |
+| 6. Trees, Heaps, and Priority Queues | 132 |
+| 7. Graphs and Graph Traversal | 171 |
 
 | **Part II · Algorithm Design Techniques** | **Page** |
 | :--- | ---: |
-| 8. Divide and Conquer | 189 |
+| 8. Divide and Conquer | 188 |
 | 9. Greedy Algorithms | 219 |
-| 10. Dynamic Programming | 237 |
-| 11. Combinatorial Search and Backtracking | 270 |
-| 12. Branch and Bound | 292 |
-| 13. Randomized Algorithms | 306 |
+| 10. Dynamic Programming | 238 |
+| 11. Combinatorial Search and Backtracking | 272 |
+| 12. Branch and Bound | 294 |
+| 13. Randomized Algorithms | 308 |
 
 | **Part III · Domain-Specific Algorithms** | **Page** |
 | :--- | ---: |
-| 14. Graph Connectivity, Ordering, and Coloring | 346 |
-| 15. Minimum Spanning Trees | 358 |
-| 16. Shortest Paths | 371 |
-| 17. Network Flows | 389 |
-| 18. Linear Programming | 407 |
-| 19. String Algorithms | 420 |
-| 20. Number-Theoretic and Numerical Algorithms | 434 |
-| 21. Geometric Algorithms | 447 |
+| 14. Graph Connectivity, Ordering, and Coloring | 349 |
+| 15. Minimum Spanning Trees | 361 |
+| 16. Shortest Paths | 375 |
+| 17. Network Flows | 393 |
+| 18. Linear Programming | 413 |
+| 19. String Algorithms | 426 |
+| 20. Number-Theoretic and Numerical Algorithms | 440 |
+| 21. Geometric Algorithms | 454 |
 
 | **Part IV · Coping with Computational Hardness** | **Page** |
 | :--- | ---: |
-| 22. NP-Completeness | 460 |
-| 23. Integer Programming and LP Relaxations | 487 |
-| 24. Approximation Algorithms and Heuristics | 493 |
-| 25. Randomization and Hard Problems | 522 |
+| 22. NP-Completeness | 467 |
+| 23. Integer Programming and LP Relaxations | 496 |
+| 24. Approximation Algorithms and Heuristics | 502 |
+| 25. Randomization and Hard Problems | 531 |
 
 | **Part V · Advanced and Emerging Topics** | **Page** |
 | :--- | ---: |
-| 26. Online and Streaming Algorithms | 535 |
-| 27. Parallel Algorithms | 551 |
-| 28. Distributed Algorithms | 571 |
-| 29. Algorithms for Large-Scale Graphs and Data | 584 |
-| 30. Algorithms in Machine Learning and AI | 601 |
-| 31. Quantum Algorithms | 622 |
-| 32. Algorithmic Game Theory | 631 |
-| 33. Open Problems and Future Trends | 645 |
+| 26. Online and Streaming Algorithms | 544 |
+| 27. Parallel Algorithms | 560 |
+| 28. Distributed Algorithms | 580 |
+| 29. Algorithms for Large-Scale Graphs and Data | 593 |
+| 30. Algorithms in Machine Learning and AI | 610 |
+| 31. Quantum Algorithms | 631 |
+| 32. Algorithmic Game Theory | 640 |
+| 33. Open Problems and Future Trends | 654 |
 
 | **Appendices** | **Page** |
 | :--- | ---: |
-| A. Mathematical Reference | 651 |
-| B. Pseudocode Conventions | 658 |
-| C. Further Resources | 660 |
-| D. Answers to Selected Exercises | 662 |
+| A. Mathematical Reference | 660 |
+| B. Pseudocode Conventions | 667 |
+| C. Further Resources | 669 |
+| D. Answers to Selected Exercises | 671 |
 
 </details>
 
@@ -104,7 +106,7 @@ Check [Releases](https://github.com/aminmf/algorithm-concepts-book/releases) for
 
 Please cite the version you used. For a particular result, include its chapter and section or its theorem, algorithm, or exercise number.
 
-> Milani Fard, A. (2026). *Algorithm Concepts: From Basics to Advanced Made Simple* (Version 0.3). https://github.com/aminmf/algorithm-concepts-book
+> Milani Fard, A. (2026). *Algorithm Concepts: From Basics to Advanced Made Simple* (Version 0.9). https://github.com/aminmf/algorithm-concepts-book
 
 <details>
 <summary>BibTeX</summary>
@@ -115,7 +117,7 @@ Please cite the version you used. For a particular result, include its chapter a
   title     = {{Algorithm Concepts: From Basics to Advanced Made Simple}},
   publisher = {Amin Milani Fard},
   year      = {2026},
-  note      = {Version 0.3},
+  note      = {Version 0.9},
   url       = {https://github.com/aminmf/algorithm-concepts-book}
 }
 ```

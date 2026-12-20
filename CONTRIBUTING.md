@@ -21,6 +21,8 @@ Suggested wording or reference, if available:
 
 ### Example of a clarification request
 
+This example comes from a working manuscript. Version 0.9 clarifies the distinction on pp. 81 and 88.
+
 > **Chapter 4, Algorithm 4.3 — What counts as a comparison?**
 >
 > In version 0.3 (20 December 2026), p. 81, I searched for 7 in [2, 5, 8]. At the first midpoint, I tested whether 7 equals 5 and then whether 7 is less than 5. I counted two tests before discarding half the range. Does the running-time argument count those tests separately or count one visit to the midpoint?

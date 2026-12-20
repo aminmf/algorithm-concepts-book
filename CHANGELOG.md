@@ -2,7 +2,7 @@
 
 [Book releases](https://github.com/aminmf/algorithm-concepts-book/releases) · [Errata](ERRATA.md) · [How this book was made](HISTORY.md)
 
-## v0.9 · Public review edition (unreleased)
+## v0.9 · Public Review Draft (unreleased)
 
 This draft of *Algorithm Concepts* is being prepared for public review. It has 729 pages, 33 chapters in five parts, four appendices, and 587 exercises.
 
@@ -10,7 +10,7 @@ This draft of *Algorithm Concepts* is being prepared for public review. It has 7
 
 ### Finding your way through the book
 
-- Each chapter opens with learning outcomes and a level of **Core**, **Intermediate**, or **Advanced survey**. The survey chapters in Part V explain what they cover, what they leave out, and which ideas to take away.
+- Chapters 1–32 open with learning outcomes and a level of **Core**, **Intermediate**, or **Advanced survey**. Chapter 33 closes the book with a guided tour of open problems and current research.
 - Reading paths support a first course, graduate study, interview preparation, and professional use. An asterisk marks optional extensions in Parts I–IV.
 - The alphabetical *Index of Algorithms* links to all 94 numbered pseudocode blocks. Appendix D links 65 selected answers back to their exercises.
 
