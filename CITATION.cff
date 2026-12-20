@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the version of Algorithm Concepts you used. The preferred citation below is for the book."
+title: "Algorithm Concepts: From Basics to Advanced Made Simple"
+authors:
+  - family-names: "Milani Fard"
+    given-names: "Amin"
+version: "0.9"
+url: "https://github.com/aminmf/algorithm-concepts-book"
+license: CC-BY-SA-4.0
+abstract: >-
+  An open textbook on the design and analysis of algorithms. Worked
+  examples, proofs, pseudocode, and exercises connect the foundations
+  of algorithm design to graph algorithms, optimization, computational
+  hardness, streaming, and machine learning.
+keywords:
+  - algorithms
+  - algorithm design and analysis
+  - data structures
+  - graph algorithms
+  - computational complexity
+  - open textbook
+preferred-citation:
+  type: book
+  title: "Algorithm Concepts: From Basics to Advanced Made Simple"
+  authors:
+    - family-names: "Milani Fard"
+      given-names: "Amin"
+  year: 2026
+  version: "0.9"
+  publisher:
+    name: "Amin Milani Fard"
+  url: "https://github.com/aminmf/algorithm-concepts-book"
