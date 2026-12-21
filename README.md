@@ -106,7 +106,7 @@ Check [Releases](https://github.com/aminmf/algorithm-concepts-book/releases) for
 
 Please cite the version you used. For a particular result, include its chapter and section or its theorem, algorithm, or exercise number.
 
-> Milani Fard, A. (2026). *Algorithm Concepts: From Basics to Advanced Made Simple* (Version 0.9). https://github.com/aminmf/algorithm-concepts-book
+> Milani Fard, A. (2026). *Algorithm Concepts: From Basics to Advanced Made Simple* (Version 0.9, Public review draft). [https://doi.org/10.5281/zenodo.25502465](https://doi.org/10.5281/zenodo.25502465)
 
 <details>
 <summary>BibTeX</summary>
@@ -114,11 +114,12 @@ Please cite the version you used. For a particular result, include its chapter a
 ```bibtex
 @book{MilaniFard2026AlgorithmConcepts,
   author    = {Milani Fard, Amin},
-  title     = {{Algorithm Concepts: From Basics to Advanced Made Simple}},
-  publisher = {Amin Milani Fard},
+  title     = {Algorithm Concepts: From Basics to Advanced Made Simple},
   year      = {2026},
-  note      = {Version 0.9},
-  url       = {https://github.com/aminmf/algorithm-concepts-book}
+  edition   = {Version 0.9, Public Review Draft},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25502465},
+  url       = {https://doi.org/10.5281/zenodo.25502465}
 }
 ```
 
