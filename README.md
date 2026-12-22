@@ -1,7 +1,7 @@
 # Algorithm Concepts
 
 **From Basics to Advanced Made Simple**  
-An open textbook by [Amin Milani Fard](https://aminmf.github.io/) · v0.9 · Public Review Draft · 20 December 2026
+An open textbook by [Amin Milani Fard](https://aminmf.github.io/) · v0.9 · Public Review Draft · 21 December 2026
 
 📘 **[Download the Latest Edition of the Book](https://github.com/aminmf/algorithm-concepts-book/releases/latest/download/algorithm-concepts.pdf)**
 
@@ -19,7 +19,7 @@ The book grew out of more than two decades of teaching algorithms and related su
 
 Learn more about [how this book was made](HISTORY.md), including its origins, development, and the role of AI.
 
-The book starts with instructions you can follow by hand and builds toward proofs, performance analysis, and open problems. Its 33 chapters include 587 exercises, with answers to 65 selected exercises in Appendix D.
+The book starts with instructions you can follow by hand and builds toward proofs, performance analysis, and open problems. Its 34 chapters include 594 exercises, with answers to 66 selected exercises in Appendix D.
 
 ## Try the puzzle on the cover
 
@@ -29,7 +29,7 @@ Ignore the two straight tails. Each dot is a vertex. Follow the strand from one 
 2. Can you split the dots into two groups so that each navy edge connects different groups?
 3. What happens if the red edge must also connect different groups?
 
-See §7.3.3 for shortest paths and Example 24.21 on p. 521 for the maximum cut.
+See §8.3.3 for shortest paths and Example 25.21 on p. 540 for the maximum cut.
 
 <br clear="right">
 
@@ -40,69 +40,70 @@ Check [Releases](https://github.com/aminmf/algorithm-concepts-book/releases) for
 | If you are… | Start here |
 | --- | --- |
 | New to programming | Work through **How to read pseudocode** on p. 2 with a pencil. Appendix A covers the math and Appendix B explains the notation. |
-| Taking a first course | Read Chapters 1–12, selections from Chapter 13, then Chapters 14–16 and 22. Save sections marked with an asterisk (\*) for a second pass. |
-| Taking a graduate course | Review Chapters 2, 3, and 10. Study randomization, flows, and linear programming in Chapters 13, 17, and 18. Review branch and bound in Chapter 12 before tackling Part IV. |
-| Working with data streams | For “Have I seen this key?” see §13.7.3. For “How often?” see §26.6.3. For “How many distinct keys?” see §26.6.4. |
+| Taking a first course | Read Chapters 1–13, selections from Chapter 14, then Chapters 15–17 and 23. Save sections marked with an asterisk (\*) for a second pass. |
+| Taking a graduate course | Review Chapters 2, 3, and 11. Study randomization, flows, and linear programming in Chapters 14, 18, and 19. Review branch and bound in Chapter 13 before tackling Part IV. |
+| Working with data streams | For “Have I seen this key?” see §14.7.3. For “How often?” see §27.6.3. For “How many distinct keys?” see §27.6.4. |
 
-**Teaching a class?** Use two versions of knapsack to compare four approaches. If you can take part of an item, a greedy rule solves the knapsack problem (§9.2). What fails when each item must be taken whole or left behind? Compare dynamic programming (§10.8), branch and bound (§12.3), and approximation (§24.7).
+**Teaching a class?** Use two versions of knapsack to compare four approaches. If you can take part of an item, a greedy rule solves the knapsack problem (§10.2). What fails when each item must be taken whole or left behind? Compare dynamic programming (§11.8), branch and bound (§13.3), and approximation (§25.7).
 
 <details>
-<summary><strong>Browse all 33 chapters and four appendices by printed page number in v0.9</strong></summary>
+<summary><strong>Browse all 34 chapters and four appendices by printed page number in v0.9</strong></summary>
 
 | **Part I · Foundations** | **Page** |
 | :--- | ---: |
 | 1. Introduction to Algorithms | 3 |
 | 2. Mathematical Background and Complexity Analysis | 19 |
 | 3. Recursion and Recurrences | 50 |
-| 4. Searching and Sorting | 75 |
-| 5. Basic Data Structures | 95 |
-| 6. Trees, Heaps, and Priority Queues | 132 |
-| 7. Graphs and Graph Traversal | 171 |
+| 4. Searching and Sorting | 76 |
+| 5. Basic Data Structures | 97 |
+| 6. Trees, Priority Queues, and Heaps | 128 |
+| 7. Maps, Sets, and Hash Tables | 168 |
+| 8. Graphs and Graph Traversal | 183 |
 
 | **Part II · Algorithm Design Techniques** | **Page** |
 | :--- | ---: |
-| 8. Divide and Conquer | 188 |
-| 9. Greedy Algorithms | 219 |
-| 10. Dynamic Programming | 238 |
-| 11. Combinatorial Search and Backtracking | 272 |
-| 12. Branch and Bound | 294 |
-| 13. Randomized Algorithms | 308 |
+| 9. Divide and Conquer | 200 |
+| 10. Greedy Algorithms | 231 |
+| 11. Dynamic Programming | 250 |
+| 12. Backtracking | 286 |
+| 13. Branch and Bound | 311 |
+| 14. Randomized Algorithms | 326 |
 
 | **Part III · Domain-Specific Algorithms** | **Page** |
 | :--- | ---: |
-| 14. Graph Connectivity, Ordering, and Coloring | 349 |
-| 15. Minimum Spanning Trees | 361 |
-| 16. Shortest Paths | 375 |
-| 17. Network Flows | 393 |
-| 18. Linear Programming | 413 |
-| 19. String Algorithms | 426 |
-| 20. Number-Theoretic and Numerical Algorithms | 440 |
-| 21. Geometric Algorithms | 454 |
+| 15. Graph Ordering, Connectivity, and Coloring | 367 |
+| 16. Minimum Spanning Trees | 380 |
+| 17. Shortest Paths | 394 |
+| 18. Network Flows | 413 |
+| 19. Linear Programming | 432 |
+| 20. String Algorithms | 445 |
+| 21. Number-Theoretic and Numerical Algorithms | 459 |
+| 22. Geometric Algorithms | 473 |
 
 | **Part IV · Coping with Computational Hardness** | **Page** |
 | :--- | ---: |
-| 22. NP-Completeness | 467 |
-| 23. Integer Programming and LP Relaxations | 496 |
-| 24. Approximation Algorithms and Heuristics | 502 |
-| 25. Randomization and Hard Problems | 531 |
+| 23. NP-Completeness | 486 |
+| 24. Integer Programming and LP Relaxations | 515 |
+| 25. Approximation Algorithms and Heuristics | 521 |
+| 26. Randomization and Hard Problems | 550 |
 
 | **Part V · Advanced and Emerging Topics** | **Page** |
 | :--- | ---: |
-| 26. Online and Streaming Algorithms | 544 |
-| 27. Parallel Algorithms | 560 |
-| 28. Distributed Algorithms | 580 |
-| 29. Algorithms for Large-Scale Graphs and Data | 593 |
-| 30. Algorithms in Machine Learning and AI | 610 |
-| 31. Quantum Algorithms | 631 |
-| 32. Algorithmic Game Theory | 640 |
-| 33. Open Problems and Future Trends | 654 |
+| 27. Online and Streaming Algorithms | 564 |
+| 28. Parallel Algorithms | 580 |
+| 29. Distributed Algorithms | 600 |
+| 30. Algorithms for Large-Scale Graphs and Data | 613 |
+| 31. Algorithms in Machine Learning and AI | 630 |
+| 32. Quantum Algorithms | 651 |
+| 33. Algorithmic Game Theory | 660 |
+| 34. Open Problems and Future Trends | 674 |
 
 | **Appendices** | **Page** |
 | :--- | ---: |
-| A. Mathematical Reference | 660 |
-| B. Pseudocode Conventions | 667 |
-| C. Further Resources | 669 |
-| D. Answers to Selected Exercises | 671 |
+| A. Mathematical Reference | 680 |
+| B. Pseudocode Conventions | 687 |
+| C. Further Resources | 689 |
+| D. Answers to Selected Exercises | 691 |
 
 </details>
 
