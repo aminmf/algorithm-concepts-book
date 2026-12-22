@@ -2,13 +2,11 @@
 
 Match the version and date on your cover to the heading below. Page numbers refer to the printed pages. If your copy already includes a clarification, you can skip that entry.
 
-## Version 0.9 · Public Review Draft · 20 December 2026
+## Version 0.9 · Public Review Draft released on 21 December 2026
 
 The four entries below describe the earlier working manuscript. In v0.9, see p. 45 for smoothed analysis, pp. 81 and 88 for midpoint probes, p. 198 for three-way quicksort, and pp. 477 and 503 for the approximation argument.
 
 If you find an issue in the public review draft, [report it here](https://github.com/aminmf/algorithm-concepts-book/issues/new). Please include the version and the printed page number.
-
-## Version 0.3 · Working manuscript · 20 December 2026
 
 ### Page 44 · §2.4.3 · Smoothed analysis of the simplex method
 
