@@ -3,11 +3,15 @@
 **From Basics to Advanced Made Simple**  
 An open textbook by [Amin Milani Fard](https://aminmf.github.io/) · v0.9 · Public Review Draft · 20 December 2026
 
-**[Book website](https://aminmf.github.io/algorithm-concepts-book/)** · **[Book releases](https://github.com/aminmf/algorithm-concepts-book/releases)** · [Errata](ERRATA.md) · [Changelog](CHANGELOG.md) · [History](HISTORY.md) · [Report an issue](https://github.com/aminmf/algorithm-concepts-book/issues/new) · [Cite the book](#cite-the-book)
+📘 **[Download the Latest Edition of the Book](https://github.com/aminmf/algorithm-concepts-book/releases/latest/download/algorithm-concepts.pdf)**
 
-<a href="assets/cover.png"><img align="right" width="235" src="assets/cover.png" alt="The cover knot forms a cycle of five dots. One red edge joins the two red dots. The other four edges are navy."></a>
+**[Book website](https://aminmf.github.io/algorithm-concepts-book/)** · [Book releases](https://github.com/aminmf/algorithm-concepts-book/releases) · [Errata](ERRATA.md) · [Changelog](CHANGELOG.md) · [History](HISTORY.md) · [Report an issue](https://github.com/aminmf/algorithm-concepts-book/issues/new) · [Cite the book](#cite-the-book)
+
 
 ## About the book
+
+
+<a href="assets/cover.png"><img align="right" width="235" src="assets/cover.png" alt="The cover knot forms a cycle of five dots. One red edge joins the two red dots. The other four edges are navy."></a>
 
 *Algorithm Concepts* is a free and openly licensed textbook that introduces algorithms from the fundamentals to advanced and emerging topics, emphasizing intuition, worked examples, visual explanations, and mathematical reasoning.
 
