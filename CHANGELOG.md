@@ -2,7 +2,7 @@
 
 [Book website](https://aminmf.github.io/algorithm-concepts-book/) · [Book releases](https://github.com/aminmf/algorithm-concepts-book/releases) · [Errata](ERRATA.md) · [How this book was made](HISTORY.md)
 
-## v0.9 · Public Review Draft (unreleased)
+## v0.9 · Public Review Draft (released)
 
 **Manuscript dated 21 December 2026.** This is the first version of *Algorithm Concepts* prepared for public review. It has 759 pages, 34 chapters in five parts, four appendices, and 594 exercises. The manuscript went through 117 numbered revision batches and 18 rounds of review.
 
