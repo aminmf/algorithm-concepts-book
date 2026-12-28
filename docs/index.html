@@ -107,6 +107,22 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{header,footer,.actions,.tools,.skip{display:none}.hero,.section{padding:1.2rem 0}.wrap{width:100%}details{break-inside:avoid}h1{font-size:4rem}body{background:white}}
+
+/* Language editions */
+.edition-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;list-style:none;padding:0;margin:0}
+.edition{border:1px solid var(--rule);border-radius:5px;padding:.85rem 1rem;min-width:0}
+.edition.available{border-color:var(--ink)}
+.edition.current{border-color:var(--accent)}
+.edition-name{display:block;font-size:1.15rem;font-weight:600;line-height:1.4}
+.edition-meta{display:block;font-size:.85rem;color:var(--text);margin-top:.2rem}
+.edition.current .edition-meta{color:var(--accent)}
+.edition a{display:inline-block;font-size:.88rem;font-weight:600;margin-top:.45rem}
+.edition-later{margin-top:1.35rem}
+.edition-later summary{display:flex;align-items:center;gap:.5rem;font-size:.92rem;font-weight:600}
+.edition-later .edition-grid{margin-top:.75rem}
+.edition-later .edition{border-style:dashed}
+@media(max-width:420px){.edition-grid{grid-template-columns:1fr}}
+@media print{#editions{display:none}}
 </style>
 </head>
 <body>
@@ -121,6 +137,7 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
     Amin Milani Fard
   </a>
   <nav aria-label="Main">
+    <a href="#editions">Languages</a>
     <a href="#contents">Contents</a>
     <a href="#reading">Reading paths</a>
     <a href="#cite">Cite</a>
@@ -136,6 +153,7 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
       <p class="lead">How do you design an algorithm, prove it works, and decide when to use it? Follow worked examples from the first loop to graph optimization and machine learning.</p>
       <div class="actions">
         <a id="book" class="main-link" href="https://github.com/aminmf/algorithm-concepts-book/releases"><span>Book releases</span> <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+        <a href="#editions" class="text-link">Language editions <span aria-hidden="true">↓</span></a>
         <a href="#contents" class="text-link">Browse chapters <span aria-hidden="true">↓</span></a>
       </div>
     </div>
@@ -155,11 +173,40 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
       </figcaption>
     </figure>
   </section>
+  <section id="editions" class="section" aria-labelledby="editions-title">
+    <div>
+      <h2 id="editions-title">Language editions</h2>
+      <p class="note">Algorithms without language barriers. Translations aim to make this open textbook more accessible to undergraduate and graduate students worldwide.</p>
+      <p class="note">Choose an available edition below. New translations will be added as they are ready.</p>
+    </div>
+    <div>
+      <!-- To publish a translation, update its status and add a link to its released PDF. -->
+      <ul class="edition-grid" aria-label="Current and planned language editions">
+          <li class="edition available" data-language="en"><span class="edition-name" lang="en" dir="ltr">English</span><span class="edition-meta">Original edition · Available</span><a id="english-edition" href="https://github.com/aminmf/algorithm-concepts-book/releases">Get the English edition ↗</a></li>
+          <li class="edition current" data-language="fa"><span class="edition-name" lang="fa" dir="rtl">فارسی</span><span class="edition-meta">Persian (Farsi) · In progress</span></li>
+          <li class="edition " data-language="zh-Hans"><span class="edition-name" lang="zh-Hans" dir="ltr">简体中文</span><span class="edition-meta">Chinese (Simplified) · Planned</span></li>
+          <li class="edition " data-language="es"><span class="edition-name" lang="es" dir="ltr">Español</span><span class="edition-meta">Spanish · Planned</span></li>
+          <li class="edition " data-language="ar"><span class="edition-name" lang="ar" dir="rtl">العربية</span><span class="edition-meta">Arabic · Planned</span></li>
+          <li class="edition " data-language="ja"><span class="edition-name" lang="ja" dir="ltr">日本語</span><span class="edition-meta">Japanese · Planned</span></li>
+          <li class="edition " data-language="pt"><span class="edition-name" lang="pt" dir="ltr">Português</span><span class="edition-meta">Portuguese · Planned</span></li>
+          <li class="edition " data-language="ru"><span class="edition-name" lang="ru" dir="ltr">Русский</span><span class="edition-meta">Russian · Planned</span></li>
+      </ul>
+      <details class="edition-later">
+        <summary><span class="sign" aria-hidden="true"></span>More languages under consideration</summary>
+        <ul class="edition-grid" aria-label="Languages under consideration">
+          <li class="edition " data-language="fr"><span class="edition-name" lang="fr" dir="ltr">Français</span><span class="edition-meta">French · Under consideration</span></li>
+          <li class="edition " data-language="de"><span class="edition-name" lang="de" dir="ltr">Deutsch</span><span class="edition-meta">German · Under consideration</span></li>
+          <li class="edition " data-language="tr"><span class="edition-name" lang="tr" dir="ltr">Türkçe</span><span class="edition-meta">Turkish · Under consideration</span></li>
+          <li class="edition " data-language="ur"><span class="edition-name" lang="ur" dir="rtl">اردو</span><span class="edition-meta">Urdu · Under consideration</span></li>
+        </ul>
+      </details>
+    </div>
+  </section>
   <section id="contents" class="section" aria-labelledby="contents-title">
     <div>
       <h2 id="contents-title">Contents</h2>
       <p class="note">34 chapters, 594 exercises and 66 selected answers.</p>
-      <p class="note">Page numbers refer to version 0.9, dated 21 December 2026.</p>
+      <p class="note">Page numbers refer to the English edition, version 0.9, dated 21 December 2026.</p>
     </div>
     <div>
       <details class="group">
@@ -289,6 +336,9 @@ async function findBook() {
     const pdf = new URL(selected.browser_download_url);
     if (pdf.origin !== 'https://github.com' || !pdf.pathname.startsWith('/' + repo + '/releases/download/' + tag + '/')) return;
     link.href = pdf.href;
+    const english = document.getElementById("english-edition");
+    english.href = pdf.href;
+    english.textContent = "Download English PDF ↗";
     link.querySelector('span').textContent = 'Download PDF';
   } catch {
     // No network or unavailable API. The original link stays in place.
@@ -309,7 +359,7 @@ scJsHost+
 <noscript><div class="statcounter"><a title="real time web
 analytics" href="https://statcounter.com/"
 target="_blank"><img class="statcounter"
-src="https://c.statcounter.com/7995085/0/94d6ec71/0/"
+src="https://c.statcounter.com/7995085/0/94d6ec71/1/"
 alt="real time web analytics"
 referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 <!-- End of StatCounter Code for Default Guide -->
