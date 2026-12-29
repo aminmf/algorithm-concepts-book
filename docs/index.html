@@ -117,6 +117,9 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
 .edition-meta{display:block;font-size:.85rem;color:var(--text);margin-top:.2rem}
 .edition.current .edition-meta{color:var(--accent)}
 .edition a{display:inline-block;font-size:.88rem;font-weight:600;margin-top:.45rem}
+.edition-links{display:flex;flex-wrap:wrap;column-gap:1rem;align-items:baseline}
+.cite-edition + .cite-edition{border-top:1px solid var(--rule);padding-top:1.25rem;margin-top:1.25rem}
+.cite-edition h3{margin:0 0 .55rem;font-size:1rem}
 .edition-later{margin-top:1.35rem}
 .edition-later summary{display:flex;align-items:center;gap:.5rem;font-size:.92rem;font-weight:600}
 .edition-later .edition-grid{margin-top:.75rem}
@@ -182,8 +185,8 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
     <div>
       <!-- To publish a translation, update its status and add a link to its released PDF. -->
       <ul class="edition-grid" aria-label="Current and planned language editions">
-          <li class="edition available" data-language="en"><span class="edition-name" lang="en" dir="ltr">English</span><span class="edition-meta">Original edition · Available</span><a id="english-edition" href="https://github.com/aminmf/algorithm-concepts-book/releases">Get the English edition ↗</a></li>
-          <li class="edition current" data-language="fa"><span class="edition-name" lang="fa" dir="rtl">فارسی</span><span class="edition-meta">Persian (Farsi) · In progress</span></li>
+          <li class="edition available" data-language="en"><span class="edition-name" lang="en" dir="ltr">English</span><span class="edition-meta">Original edition · v0.9 · Available</span><div class="edition-links"><a id="english-edition" href="https://github.com/aminmf/algorithm-concepts-book/releases/download/v0.9/algorithm-concepts.pdf">Download PDF ↗</a><a href="https://doi.org/10.5281/zenodo.25502465">Zenodo ↗</a></div></li>
+          <li class="edition available" data-language="fa"><span class="edition-name" lang="fa" dir="rtl">فارسی</span><span class="edition-meta">Persian (Farsi) · v0.9 · Available</span><div class="edition-links"><a id="persian-edition" href="https://github.com/aminmf/algorithm-concepts-book/releases/download/v0.9/algorithm-concepts-fa.pdf"><span lang="fa" dir="rtl">دریافت کتاب</span> (PDF) ↗</a><a href="https://doi.org/10.5281/zenodo.25737891">Zenodo ↗</a></div></li>
           <li class="edition " data-language="zh-Hans"><span class="edition-name" lang="zh-Hans" dir="ltr">简体中文</span><span class="edition-meta">Chinese (Simplified) · Planned</span></li>
           <li class="edition " data-language="es"><span class="edition-name" lang="es" dir="ltr">Español</span><span class="edition-meta">Spanish · Planned</span></li>
           <li class="edition " data-language="ar"><span class="edition-name" lang="ar" dir="rtl">العربية</span><span class="edition-meta">Arabic · Planned</span></li>
@@ -292,8 +295,10 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
     </div>
   </section>
   <section id="cite" class="section" aria-labelledby="cite-title">
-    <div><h2 id="cite-title">Cite the book</h2><p class="note">Use the version number on your copy.</p></div>
+    <div><h2 id="cite-title">Cite the book</h2><p class="note">Choose the edition you read and use the version number on your copy.</p></div>
     <div class="cite">
+      <div class="cite-edition">
+      <h3>English · Original edition</h3>
       <p>Milani Fard, A. (2026). <cite>Algorithm Concepts: From Basics to Advanced Made Simple</cite> (Version 0.9). <a href="https://doi.org/10.5281/zenodo.25502465">https://doi.org/10.5281/zenodo.25502465</a></p>
       <details><summary>BibTeX <span class="sign" aria-hidden="true"></span></summary>
         <pre><code>@book{MilaniFard2026AlgorithmConcepts,
@@ -306,7 +311,24 @@ footer{flex-wrap:wrap;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);f
   url       = {https://doi.org/10.5281/zenodo.25502465}
 }</code></pre>
       </details>
-      <div class="tools"><a href="https://github.com/aminmf/algorithm-concepts-book/blob/main/CITATION.cff">Citation metadata</a><a href="https://github.com/aminmf/algorithm-concepts-book/releases">All releases</a></div>
+      </div>
+      <div class="cite-edition" id="cite-fa">
+      <h3>Persian (Farsi) · <span lang="fa" dir="rtl">فارسی</span></h3>
+      <p>Milani Fard, A. (2026). <cite>Algorithm Concepts: From Basics to Advanced Made Simple</cite> (Persian edition, Version 0.9, Public review draft). Zenodo. <a href="https://doi.org/10.5281/zenodo.25737891">https://doi.org/10.5281/zenodo.25737891</a></p>
+      <details><summary>Persian edition BibTeX <span class="sign" aria-hidden="true"></span></summary>
+        <pre><code>@book{MilaniFard2026AlgorithmConceptsFA,
+  author    = {Milani Fard, Amin},
+  title     = {{Algorithm Concepts: From Basics to Advanced Made Simple}},
+  publisher = {Zenodo},
+  year      = {2026},
+  note      = {Persian edition, Version 0.9, Public review draft},
+  language  = {Persian},
+  doi       = {10.5281/zenodo.25737891},
+  url       = {https://doi.org/10.5281/zenodo.25737891}
+}</code></pre>
+      </details>
+      </div>
+      <div class="tools"><a href="https://github.com/aminmf/algorithm-concepts-book/blob/main/CITATION.cff">Original edition citation metadata</a><a href="https://github.com/aminmf/algorithm-concepts-book/releases">All releases</a></div>
     </div>
   </section>
 </main>
