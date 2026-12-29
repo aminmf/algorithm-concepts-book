@@ -3,10 +3,20 @@
 **From Basics to Advanced Made Simple**  
 An open textbook by [Amin Milani Fard](https://aminmf.github.io/) · v0.9 · Public Review Draft · 21 December 2026
 
-📘 **[Download the Latest Edition of the Book](https://github.com/aminmf/algorithm-concepts-book/releases/latest/download/algorithm-concepts.pdf)**
-
+<!-- 
+**[Download the Latest Edition of the Book](https://github.com/aminmf/algorithm-concepts-book/releases/latest/download/algorithm-concepts.pdf)**
+ -->
 **[Book website](https://aminmf.github.io/algorithm-concepts-book/)** · [Book releases](https://github.com/aminmf/algorithm-concepts-book/releases) · [Errata](ERRATA.md) · [Changelog](CHANGELOG.md) · [History](HISTORY.md) · [Report an issue](https://github.com/aminmf/algorithm-concepts-book/issues/new) · [Cite the book](#cite-the-book)
 
+## 📘 Download the book
+
+The book is freely available in the following languages:
+
+- **English:** [Download PDF](https://github.com/aminmf/algorithm-concepts-book/releases/download/v0.9/algorithm-concepts.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25502465)
+- **Persian (فارسی):** [دریافت کتاب](https://github.com/aminmf/algorithm-concepts-book/releases/download/v0.9/algorithm-concepts-fa.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25737891)
+
+<!--See the [book website](https://aminmf.github.io/algorithm-concepts-book/)
+for additional language editions as they become available.-->
 
 ## About the book
 
