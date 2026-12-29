@@ -4,6 +4,13 @@
 
 ## v0.9 · Public Review Draft (released)
 
+### Translations update
+
+- Published the Persian (Farsi) edition of version 0.9 on 28 Dec 2026.
+- Added Persian PDF downloads and separate citation metadata.
+- Assigned Zenodo DOI: 10.5281/zenodo.25737891.
+- Updated the book website to support multiple language editions.
+
 **Manuscript dated 21 December 2026.** This is the first version of *Algorithm Concepts* prepared for public review. It has 759 pages, 34 chapters in five parts, four appendices, and 594 exercises. The manuscript went through 117 numbered revision batches and 18 rounds of review.
 
 **Help shape the first edition, v1.0.** Which explanation made you stop and reread a paragraph? Did you find a counterexample or a missing assumption? [Report an issue](https://github.com/aminmf/algorithm-concepts-book/issues/new) with the version, printed page, and section or exercise number. See the [contribution guide](CONTRIBUTING.md) for an example.
